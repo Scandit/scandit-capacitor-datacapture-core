@@ -297,7 +297,7 @@ __decorate([
 
 class DataCaptureVersion {
     static get pluginVersion() {
-        return '8.7.5';
+        return '8.7.6';
     }
     /**
      * Version of the native SDK the plugin is running against. Read from the Core defaults
